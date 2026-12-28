@@ -8,7 +8,7 @@ An interactive Power BI dashboard was developed to present key HR metrics and pr
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.png)
+![HR Analytics Dashboard](https://github.com/karansingh2328/HR-Analytics-Employee-Attrition-Analysis/blob/main/Images/HR_Analytics_Dashboard.png.png)
 
 ## Key Performance Indicators
 
